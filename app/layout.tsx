@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Laxmirlola Behera",
-      url: "https://www.linkedin.com/in/laxmirlola-behera-43806b279/",
+      url: "https://www.linkedin.com/in/laxmirlola-behera/",
     },
   ],
   generator: "Next.js",
