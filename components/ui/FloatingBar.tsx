@@ -27,7 +27,7 @@ const FloatingBar = () => {
         style={NAV_CONTAINER_STYLES}
       >
         <Socials />
-        <DownloadCV fileUrl="assets/LaxmiCv.pdf" fileName="Laxmirlola-CV.pdf" />
+        <DownloadCV fileUrl="/assets/LaxmiCv.pdf" fileName="Laxmirlola-Behera-Resume.pdf" />
       </motion.div>
     </AnimatePresence>
   );

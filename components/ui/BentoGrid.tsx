@@ -54,7 +54,7 @@ export const BentoGridItem: React.FC<BentoGridItemProps> = ({
         <div className="w-full h-full absolute">
           <img
             src={img}
-            alt={`Image for ${title}`}
+            alt=""
             className="object-cover object-center opacity-20 w-full h-full"
           />
         </div>
@@ -74,19 +74,21 @@ export const BentoGridItem: React.FC<BentoGridItemProps> = ({
         )}
       >
         <div className="flex items-end gap-5">
-          <div className="space-y-10">
+          <div className="space-y-4 shrink-0">
             {github && (
               <a
                 href={github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cursor-pointer"
+                aria-label={`Source code for ${title}`}
+                className="cursor-pointer flex items-center gap-2 text-sm font-semibold hover:underline"
               >
                 <img
-                  src="assets/git.svg"
-                  alt="GitHub"
-                  className="min-w-8 transform transition-all duration-300 ease-in-out hover:scale-110 hover:fill-red-600 mb-2"
+                  src="/assets/git.svg"
+                  alt=""
+                  className="w-6 transform transition-all duration-300 ease-in-out hover:scale-110"
                 />
+                Code
               </a>
             )}
 
@@ -95,13 +97,15 @@ export const BentoGridItem: React.FC<BentoGridItemProps> = ({
                 href={link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cursor-pointer"
+                aria-label={`Live demo of ${title}`}
+                className="cursor-pointer flex items-center gap-2 text-sm font-semibold hover:underline"
               >
                 <img
-                  src="assets/link.svg"
-                  alt="External link"
-                  className="min-w-8 transform transition-all duration-300 ease-in-out hover:scale-110 hover:fill-red-600 mb-2"
+                  src="/assets/link.svg"
+                  alt=""
+                  className="w-6 transform transition-all duration-300 ease-in-out hover:scale-110"
                 />
+                Live demo
               </a>
             )}
           </div>

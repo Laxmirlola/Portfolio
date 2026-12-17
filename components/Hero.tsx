@@ -1,4 +1,5 @@
 import Button from "./Button";
+import { education } from "@/data";
 import Reveal from "./ui/Reveal";
 import { Spotlight } from "./ui/Spotlight";
 
@@ -23,22 +24,35 @@ const Hero = () => {
           </h1>
         </Reveal>
         <h2 className="title my-6 text-xl md:text-3xl lg:text-5xl">
-          I&apos;m a Full Stack Web Developer
+          Full Stack Developer building AI-powered web apps
         </h2>
         <p className="max-w-[700px] mx-auto">
-          A curious coder and web wizard who loves turning ideas into cool,
-          interactive websites. Obsessed with JavaScript, React, and all things
-          tech. When I’m not debugging, you’ll find me geeking out over APIs or
-          perfecting my Node.js skills. Got a project or just wanna chat about
-          code? Hit me up—let’s build something awesome together! 🌸
+          I build end-to-end apps with React, Node.js, Spring Boot and FastAPI,
+          and bring in AI where it helps: RAG search with FAISS and LLM APIs
+          like Groq and Gemini.
         </p>
-        <a className="mt-10 mx-auto" href="#contact">
-          <Button
-            title="Contact me"
-            icon={<img src="assets/send.svg" />}
-            position="right"
-          />
-        </a>
+        <p className="max-w-[700px] mx-auto mt-4 opacity-80">
+          B.Tech CSE, KIIT ({education.period.split(" - ")[1]}) · {education.grade} ·
+          Open to full-time developer roles
+        </p>
+        <div className="mt-10 mx-auto flex flex-col sm:flex-row gap-4">
+          <a href="#projects">
+            <Button
+              title="View projects"
+              icon={<img src="/assets/link.svg" alt="" />}
+              position="right"
+              as="span"
+            />
+          </a>
+          <a href="#contact">
+            <Button
+              title="Contact me"
+              icon={<img src="/assets/send.svg" alt="" />}
+              position="right"
+              as="span"
+            />
+          </a>
+        </div>
       </div>
     </div>
   );
