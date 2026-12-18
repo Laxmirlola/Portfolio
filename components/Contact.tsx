@@ -1,5 +1,6 @@
 import Button from "./Button";
 import Reveal from "./ui/Reveal";
+import { contactEmail } from "@/data";
 
 const Contact = () => {
   return (
@@ -17,16 +18,36 @@ const Contact = () => {
           </h2>
         </Reveal>
 
-        <a
-          className="mt-10"
-          href="mailto:laxmirlolabehera@gmail.com?subject=Let's%20Connect&body=Hi%20Laxmirlola"
-        >
-          <Button
-            title="Let's connect"
-            icon={<img src="assets/send.svg" />}
-            position="right"
-          />
+        <p className="mt-6 max-w-[600px] opacity-80">
+          I&apos;m open to full-time developer roles. The quickest way to reach
+          me is email or LinkedIn.
+        </p>
+        <a className="mt-4 font-semibold hover:underline" href={`mailto:${contactEmail}`}>
+          {contactEmail}
         </a>
+
+        <div className="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href={`mailto:${contactEmail}?subject=Let's%20Connect&body=Hi%20Laxmirlola`}>
+            <Button
+              title="Email me"
+              icon={<img src="/assets/send.svg" alt="" />}
+              position="right"
+              as="span"
+            />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/laxmirlola-behera/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button
+              title="LinkedIn"
+              icon={<img src="/assets/linkedin.svg" alt="" />}
+              position="right"
+              as="span"
+            />
+          </a>
+        </div>
       </div>
     </section>
   );

@@ -5,9 +5,9 @@ import { Sparkle } from "./ui/Sparkle";
 const Experience = (): JSX.Element => (
   <section id="experience" className="sm:py-20 w-full">
     <h3 className="title">
-      My{' '}
+      Experience &{' '}
       <span className="bg-gradient-to-r from-purple to-red-700 bg-clip-text text-transparent">
-        experience.
+        leadership.
       </span>
     </h3>
 
@@ -17,7 +17,7 @@ const Experience = (): JSX.Element => (
           <div className="p-3 md:p-5 lg:p-10">
             <div className="text-start">
 
-              <div className="flex justify-between"><div>
+              <div className="flex flex-col sm:flex-row sm:justify-between gap-2"><div>
                 <h3 className="text-justify text-lg lg:text-3xl font-extrabold">{company}</h3>
                 <p className="text-xl md:text-2xl font-bold mt-3">
                   <span className="bg-gradient-to-r from-purple to-red-700 bg-clip-text text-transparent">
@@ -26,13 +26,14 @@ const Experience = (): JSX.Element => (
                 </p>
               </div>
 
-                <div className="text-end opacity-80">
+                <div className="sm:text-end opacity-80">
                   <p>{period}</p>
                   <p>{location}</p>
                 </div></div>
 
               <p className="my-5">{desc}</p>
 
+              {skills.length > 0 && (
               <div className="flex flex-wrap gap-2 mt-10">
                 {skills.map((skill) => (
                   <div
@@ -43,6 +44,7 @@ const Experience = (): JSX.Element => (
                   </div>
                 ))}
               </div>
+              )}
             </div>
           </div>
         </Sparkle>

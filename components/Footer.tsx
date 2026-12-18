@@ -5,8 +5,8 @@ const Footer = () => {
     <footer className="w-full sm:pt-60 pb-10 relative overflow-hidden ">
       <div className="w-full absolute left-0 top-0 min-h-96">
         <img
-          src="assets/img-footer.svg"
-          alt="grid"
+          src="/assets/img-footer.svg"
+          alt=""
           className="w-full h-full opacity-20"
         />
       </div>
@@ -25,7 +25,16 @@ const Footer = () => {
           <small>If you vibe with it, smash that star button! ⭐</small>
         </div> */}
         <p className="md:text-base text-sm md:font-normal font-light mt-5 opacity-60">
-          Crafted with ❤{" "}
+          © {new Date().getFullYear()} Laxmirlola Behera · Built with Next.js
+          and Tailwind CSS · Design adapted from{" "}
+          <a
+            className="underline"
+            href="https://github.com/atzin-escandia/devfolio"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            devfolio
+          </a>
         </p>
       </div>
     </footer>

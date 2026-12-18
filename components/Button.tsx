@@ -6,15 +6,20 @@ const Button = ({
   position,
   handleClick,
   otherClasses,
+  as = "button",
 }: {
   title: string;
   icon: React.ReactNode;
   position: string;
   handleClick?: () => void;
   otherClasses?: string;
+  // Use "span" when the button sits inside a link, so we never nest a
+  // <button> inside an <a> (invalid HTML that confuses screen readers).
+  as?: "button" | "span";
 }) => {
+  const Tag = as;
   return (
-    <button
+    <Tag
       className="relative inline-flex h-10 sm:h-12 w-full md:w-48 overflow-hidden rounded-3xl p-[1px] focus:outline-none transform transition-all duration-300 ease-in-out hover:scale-105"
       onClick={handleClick}
     >
@@ -28,7 +33,7 @@ const Button = ({
           {title}</span>
         {position === "right" && icon}
       </span>
-    </button>
+    </Tag>
   );
 };
 
