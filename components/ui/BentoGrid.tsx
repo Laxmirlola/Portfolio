@@ -73,8 +73,8 @@ export const BentoGridItem: React.FC<BentoGridItemProps> = ({
           "group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-40 flex flex-col px-5 py-5 lg:py-10"
         )}
       >
-        <div className="flex items-end gap-5">
-          <div className="space-y-4 shrink-0">
+        <div className="flex flex-col-reverse md:flex-row md:items-end gap-5">
+          <div className="flex md:flex-col gap-6 md:gap-4 shrink-0">
             {github && (
               <a
                 href={github}
