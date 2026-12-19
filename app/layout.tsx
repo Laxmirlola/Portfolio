@@ -22,18 +22,35 @@ export default function RootLayout({
   );
 }
 
-// Change this data with your own 🤭
 export const metadata: Metadata = {
   title: {
     default: "Laxmirlola Behera ✷ Portfolio",
     template: "%s - Laxmirlola Behera",
   },
   description:
-    "A customizable portfolio template for frontend developers. Showcase your skills, projects, and experience with a clean and modern design.",
+    "Laxmirlola Behera — Full Stack Developer (Java, Spring Boot, React, Node.js) building AI-powered applications. B.Tech CSE, KIIT University, 2026. Projects, skills and contact.",
+  keywords: [
+    "Laxmirlola Behera",
+    "Full Stack Developer",
+    "Java",
+    "Spring Boot",
+    "React",
+    "AI",
+    "KIIT",
+    "Portfolio",
+  ],
+  openGraph: {
+    title: "Laxmirlola Behera | Full Stack Developer",
+    description:
+      "Full-stack developer building AI-powered apps with Java, Spring Boot, React and Node.js.",
+    url: "https://portfolio-ten-theta-52.vercel.app/",
+    siteName: "Laxmirlola Behera",
+    type: "website",
+  },
   icons: {
     icon: "./flower.ico",
   },
-  applicationName: "Frontend Portfolio Template by Laxmirlola Behera",
+  applicationName: "Laxmirlola Behera Portfolio",
   authors: [
     {
       name: "Laxmirlola Behera",

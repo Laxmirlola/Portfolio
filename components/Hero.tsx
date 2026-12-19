@@ -23,14 +23,13 @@ const Hero = () => {
           </h1>
         </Reveal>
         <h2 className="title my-6 text-xl md:text-3xl lg:text-5xl">
-          I&apos;m a Full Stack Web Developer
+          Full Stack Developer | AI Enthusiast
         </h2>
         <p className="max-w-[700px] mx-auto">
-          A curious coder and web wizard who loves turning ideas into cool,
-          interactive websites. Obsessed with JavaScript, React, and all things
-          tech. When I’m not debugging, you’ll find me geeking out over APIs or
-          perfecting my Node.js skills. Got a project or just wanna chat about
-          code? Hit me up—let’s build something awesome together! 🌸
+          I build full-stack applications with Java, Spring Boot, React and
+          Node.js, and bring AI into them, from RAG pipelines to LLM-powered
+          tools. Final-year B.Tech CSE student at KIIT University, graduating
+          in 2026 and open to full-time software engineering roles.
         </p>
         <a className="mt-10 mx-auto" href="#contact">
           <Button

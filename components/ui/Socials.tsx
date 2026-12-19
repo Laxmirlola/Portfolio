@@ -13,7 +13,7 @@ export const Socials = (): JSX.Element => (
         rel="noopener noreferrer"
         className="w-10 h-10 cursor-pointer flex justify-center items-center transform transition-all duration-300 ease-in-out hover:scale-110"
       >
-        <img src={img} alt="social-icon" width={20} height={20} />
+        <img src={img} alt={id === 1 ? "GitHub" : "LinkedIn"} width={20} height={20} />
       </a>
     ))}
   </div>

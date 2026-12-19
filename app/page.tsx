@@ -4,6 +4,7 @@ import FloatingBar from "@/components/ui/FloatingBar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Projects from "@/components/Projects";
+import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -19,6 +20,7 @@ const Home = () => {
           <Hero />
           <About />
           <Projects />
+          <Education />
           <Experience />
           <Contact />
         </div>

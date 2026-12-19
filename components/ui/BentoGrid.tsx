@@ -1,4 +1,3 @@
-import { skills } from "@/data";
 import { cn } from "@/lib/utils";
 
 interface BentoGridProps {

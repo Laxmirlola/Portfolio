@@ -1,35 +1,25 @@
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
+  { name: "Education", link: "#education" },
   { name: "Experience", link: "#experience" },
   { name: "Contact", link: "#contact" },
 ];
 
-export const myTechStack = [
-  "Java",
-  "Spring Boot",
-  "JavaScript",
-  "Python",
-  "C#",
-  "React JS",
-  "Redux",
-  "Node JS",
-  "Express JS",
-  "REST API",
-  "Microservices Architecture",
-  "MySQL",
-  "MongoDB",
-  "AWS",
-  "CI/CD (GitHub Actions)",
-  "Unit Testing (JUnit, Jest)",
-  "Postman",
-  "Git & GitHub",
-  "Machine Learning",
-  "Data Analytics",
-  "OOPS",
-  "DBMS",
-  "Operating Systems",
-  "SDLC",
+export const skillGroups = [
+  { title: "Languages", items: ["Java", "JavaScript", "Python", "C#"] },
+  {
+    title: "Backend",
+    items: ["Spring Boot", "Node JS", "Express JS", "REST API", "Microservices Architecture"],
+  },
+  { title: "Frontend", items: ["React JS", "Redux"] },
+  { title: "Databases", items: ["MySQL", "MongoDB"] },
+  {
+    title: "Cloud, DevOps & Testing",
+    items: ["AWS", "CI/CD (GitHub Actions)", "Unit Testing (JUnit, Jest)", "Postman", "Git & GitHub"],
+  },
+  { title: "AI & Data", items: ["Machine Learning", "Data Analytics"] },
+  { title: "Core CS", items: ["OOPS", "DBMS", "Operating Systems", "SDLC"] },
 ];
 
 export const projects = [
@@ -88,6 +78,48 @@ export const projects = [
   },
 ];
 
+export const education = [
+  {
+    id: 1,
+    institute: "Kalinga Institute of Industrial Technology (KIIT)",
+    degree: "B.Tech, Computer Science & Engineering",
+    score: "CGPA 8.66",
+    period: "2022 - 2026",
+    location: "Bhubaneswar, Odisha",
+  },
+  {
+    id: 2,
+    institute: "Vyasanagar Public School (CBSE)",
+    degree: "Senior Secondary (Class XII)",
+    score: "90.8%",
+    period: "2020 - 2022",
+    location: "Jajpur, Odisha",
+  },
+  {
+    id: 3,
+    institute: "Stewart School (ICSE)",
+    degree: "Secondary (Class X)",
+    score: "90.3%",
+    period: "2020",
+    location: "Jajpur, Odisha",
+  },
+];
+
+export const certifications = [
+  {
+    id: 1,
+    name: "Intel Unnati Industrial Training",
+    detail: "Field: Integrated Common Services to Common People (May 2024 - July 2024)",
+  },
+  {
+    id: 2,
+    name: "Full Stack Web Developer Course",
+    detail: "LinkedIn Learning",
+  },
+];
+
+export const contactEmail = "laxmirlolabehera@gmail.com";
+
 export const workExperience = [
   {
     id: 1,
@@ -112,11 +144,6 @@ export const socialMedia = [
     img: "assets/linkedin.svg",
     link: "https://www.linkedin.com/in/laxmirlola-behera/",
   },
-  {
-    id: 3,
-    img: "assets/link.svg",
-    link: "https://github.com/Laxmirlola",
-  },
 ];
 
-export const skills = ["React", "Redux", "NodeJS", "NextJS", "Tailwind"];
+
